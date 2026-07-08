@@ -1,0 +1,28 @@
+{
+  "name": "usage-window-keepalive",
+  "cron_expression": "13 */6 * * *",
+  "enabled": true,
+  "job_config": {
+    "ccr": {
+      "environment_id": "<YOUR_ENVIRONMENT_ID>",
+      "session_context": {
+        "model": "claude-haiku-4-5",
+        "allowed_tools": [],
+        "events": [
+          {
+            "data": {
+              "uuid": "<generate-a-lowercase-v4-uuid>",
+              "session_id": "",
+              "type": "user",
+              "parent_tool_use_id": null,
+              "message": {
+                "content": "Reply with a single word: ok. Do not use any tools or take any other action.",
+                "role": "user"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

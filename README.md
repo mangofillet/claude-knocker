@@ -1,5 +1,7 @@
 # Claude Knocker
 
+![Claude Knocker](assets/banner.svg)
+
 A tiny, near-zero-cost cloud routine that keeps your **Claude usage window** on a predictable schedule — so you're never caught mid-task by an unexpected **Claude Pro/Max rate-limit reset**.
 
 Also known as: a Claude usage-window keepalive, a Claude Code session pinger, a Claude 5-hour limit / rate-limit knocker, or a fix for "Claude usage resets at a random time."
